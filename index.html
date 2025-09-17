@@ -6,53 +6,72 @@
   <title>Internship Verification - AICTE Certify</title>
   <style>
     body {
-      font-family: Arial, sans-serif;
-      background-color: #f8fafc;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
       margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: #f4f6f9;
     }
-    .card {
-      background: #ffffff;
-      padding: 30px;
-      border-radius: 16px;
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
-      text-align: center;
-      max-width: 500px;
-      width: 90%;
-    }
-    h1 {
-      color: #16a34a;
-      font-size: 24px;
-      margin-bottom: 10px;
-    }
-    .status {
-      color: #16a34a;
+    header {
+      background: #0f172a;
+      padding: 15px 20px;
+      color: #ffffff;
+      font-size: 18px;
       font-weight: bold;
-      margin-bottom: 20px;
+      text-align: center;
+    }
+    .container {
+      max-width: 700px;
+      margin: 40px auto;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      padding: 30px;
+    }
+    .status-box {
+      background: #d1fae5;
+      color: #065f46;
+      border: 1px solid #10b981;
+      padding: 15px;
+      border-radius: 8px;
+      text-align: center;
+      font-weight: bold;
+      font-size: 20px;
+      margin-bottom: 25px;
     }
     table {
       width: 100%;
       border-collapse: collapse;
-      margin-top: 15px;
+      margin-top: 10px;
     }
     td {
-      padding: 10px;
-      text-align: left;
+      padding: 12px;
       border-bottom: 1px solid #e5e7eb;
     }
     td:first-child {
       font-weight: bold;
       width: 40%;
+      color: #374151;
+    }
+    td:last-child {
+      color: #111827;
+    }
+    footer {
+      margin-top: 30px;
+      text-align: center;
+      font-size: 14px;
+      color: #6b7280;
     }
   </style>
 </head>
 <body>
-  <div class="card">
-    <h1>✅ Successfully Verified!</h1>
-    <p class="status">The internship details are authentic.</p>
+  <header>
+    AICTE Internship Certification Portal
+  </header>
+
+  <div class="container">
+    <div class="status-box">
+      ✅ Successfully Verified!
+    </div>
+
     <table>
       <tr>
         <td>Name</td>
@@ -79,6 +98,10 @@
         <td>Completed</td>
       </tr>
     </table>
+
+    <footer>
+      © 2025 AICTE Internship Portal. All Rights Reserved.
+    </footer>
   </div>
 </body>
 </html>
